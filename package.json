@@ -1,0 +1,10 @@
+{
+  "name": "spin-coding-quiz",
+  "version": "1.0.0",
+  "description": "SPIN interactive coding quiz game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
