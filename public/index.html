@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SPIN - Coding Quiz Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="name-screen" class="screen active">
+        <h1>SPIN</h1>
+        <p class="subtitle">Spin the wheel. Test your coding fundamentals.</p>
+        <label for="player-name">Enter your name</label>
+        <input id="player-name" type="text" maxlength="30" placeholder="Your name" />
+        <button id="start-btn" class="primary-btn">Start Game</button>
+      </section>
+
+      <section id="wheel-screen" class="screen">
+        <h2 id="welcome-title">Welcome!</h2>
+        <div class="wheel-wrapper">
+          <div class="pointer"></div>
+          <div id="wheel" class="wheel">
+            <span style="--i: 0">Loops</span>
+            <span style="--i: 1">Strings</span>
+            <span style="--i: 2">Functions</span>
+            <span style="--i: 3">Variables</span>
+            <span style="--i: 4">Conditions</span>
+            <span style="--i: 5">Arrays</span>
+          </div>
+        </div>
+        <p id="selected-category" class="selected-category">Press spin to begin!</p>
+        <button id="spin-btn" class="primary-btn">Spin</button>
+      </section>
+
+      <section id="question-screen" class="screen">
+        <h2 id="question-category"></h2>
+        <p id="question-progress"></p>
+        <div class="question-card">
+          <p id="question-text"></p>
+          <div id="answer-options" class="options"></div>
+          <p id="feedback" class="feedback"></p>
+        </div>
+      </section>
+
+      <section id="summary-screen" class="screen">
+        <h2>Round Complete 🎉</h2>
+        <p id="score-line"></p>
+        <p id="performance-line"></p>
+
+        <div class="summary-actions">
+          <button id="show-leaderboard-btn" class="primary-btn">View Leaderboard</button>
+          <button id="play-again-btn" class="secondary-btn">Play Again</button>
+        </div>
+
+        <div id="leaderboard" class="leaderboard hidden">
+          <h3>Top 5 Players</h3>
+          <ol id="leaderboard-list"></ol>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
